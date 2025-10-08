@@ -1,0 +1,15 @@
+C:\Users\DELL\OneDrive\Desktop\CoffeeInvoice_Complete\CoffeeInvoice\obj\Debug\net6.0-windows\CoffeeInvoice.CustomerEditForm.resources
+C:\Users\DELL\OneDrive\Desktop\CoffeeInvoice_Complete\CoffeeInvoice\obj\Debug\net6.0-windows\CoffeeInvoice.CustomerForm.resources
+C:\Users\DELL\OneDrive\Desktop\CoffeeInvoice_Complete\CoffeeInvoice\obj\Debug\net6.0-windows\CoffeeInvoice.EmployeeEditForm.resources
+C:\Users\DELL\OneDrive\Desktop\CoffeeInvoice_Complete\CoffeeInvoice\obj\Debug\net6.0-windows\CoffeeInvoice.EmployeeForm.resources
+C:\Users\DELL\OneDrive\Desktop\CoffeeInvoice_Complete\CoffeeInvoice\obj\Debug\net6.0-windows\CoffeeInvoice.InvoiceCreateForm.resources
+C:\Users\DELL\OneDrive\Desktop\CoffeeInvoice_Complete\CoffeeInvoice\obj\Debug\net6.0-windows\CoffeeInvoice.InvoiceForm.resources
+C:\Users\DELL\OneDrive\Desktop\CoffeeInvoice_Complete\CoffeeInvoice\obj\Debug\net6.0-windows\CoffeeInvoice.LoginForm.resources
+C:\Users\DELL\OneDrive\Desktop\CoffeeInvoice_Complete\CoffeeInvoice\obj\Debug\net6.0-windows\CoffeeInvoice.MainForm.resources
+C:\Users\DELL\OneDrive\Desktop\CoffeeInvoice_Complete\CoffeeInvoice\obj\Debug\net6.0-windows\CoffeeInvoice.MenuEditForm.resources
+C:\Users\DELL\OneDrive\Desktop\CoffeeInvoice_Complete\CoffeeInvoice\obj\Debug\net6.0-windows\CoffeeInvoice.MenuForm.resources
+C:\Users\DELL\OneDrive\Desktop\CoffeeInvoice_Complete\CoffeeInvoice\obj\Debug\net6.0-windows\CoffeeInvoice.vbproj.GenerateResource.cache
+C:\Users\DELL\OneDrive\Desktop\CoffeeInvoice_Complete\CoffeeInvoice\obj\Debug\net6.0-windows\CoffeeInvoice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\OneDrive\Desktop\CoffeeInvoice_Complete\CoffeeInvoice\obj\Debug\net6.0-windows\CoffeeInvoice.AssemblyInfoInputs.cache
+C:\Users\DELL\OneDrive\Desktop\CoffeeInvoice_Complete\CoffeeInvoice\obj\Debug\net6.0-windows\CoffeeInvoice.AssemblyInfo.vb
+C:\Users\DELL\OneDrive\Desktop\CoffeeInvoice_Complete\CoffeeInvoice\obj\Debug\net6.0-windows\CoffeeInvoice.vbproj.CoreCompileInputs.cache
